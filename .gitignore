@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+.idea/
+.vscode/
+airflow_home/
+logs/
+airflow.db
+data/raw.json
+data/clean.csv

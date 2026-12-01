@@ -1,4 +1,4 @@
-# Python 3.11 (обязательно у всех одинаковый)
+# Python 3.11 (should be exactly the same for everyone)
 apache-airflow==2.10.5
 playwright==1.49.1
 pandas==2.1.4
